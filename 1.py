@@ -33,7 +33,7 @@ message ="Get free stuff, free gifts and free coupons now!"
 print(message.count("free"))
 
 
-url = Input("Enter URL:")
+url = input("Enter URL:")
 if url.startswith("https"):
     print("Secure URL")
 else:
@@ -41,7 +41,7 @@ else:
 
 
 resume = "I have experience in Java and Python development."
-if "Python"in resume"
+if "Python"in resume:
     print("Python skill found")
 else:
     print("Python not found")
@@ -86,7 +86,7 @@ print(clean_price)
 
 number ="+977 9841234567"
 format = number.replace("-","")
-print(formatted)
+print(format)
 
 
 data = "Aarav,22,Kathmandu,Computer Science"
